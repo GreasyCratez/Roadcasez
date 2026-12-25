@@ -1,0 +1,18 @@
+{
+  "name": "Roadcasez",
+  "manufacturer": "GreasyCratez",
+  "author": "GreasyCratez",
+  "version": "0.2.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Rdcz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/roadcasez-arm32.so",
+  "file64": "VST/roadcasez-arm64.so",
+  "description": "Electric stage grand with three sound makers in one flight case, all modelled, no samples. Real hammers hit real stiff strings, but there is no soundboard: crystal pickups under the bridge or magnet pickups over the strings hear them, with one knob from glassy to growling. Beside them, steel reeds plucked by sticky pads, and a transistor piano with eight tabs. Mix or split them over the keys. Six harps, pickup spot and distance, string mutes and tacks, sustain with half pedal and open strings, preamp, amps, stereo tremolo, phaser, chorus, echo, lo-fi and room.",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

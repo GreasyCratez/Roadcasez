@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "roadcasez",
+  "kind": "instrument",
+  "style": "keys-organ",
+  "family": "Synth",
+  "tags": ["piano", "electric-piano", "physical-modeling", "polyphonic", "keys", "vintage", "lo-fi", "tremolo"],
+  "clap": ["instrument", "synthesizer", "stereo"],
+  "vst3": "Instrument|Piano"
+}
